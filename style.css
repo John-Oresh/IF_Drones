@@ -1,0 +1,304 @@
+@import url(https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 0;
+}
+
+.bebas-neue-regular {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.nav-bg, main {
+    background:
+        linear-gradient(to right,
+            white 0%,
+            white 20%,
+            transparent 20%
+        ),
+
+        url('images/Rectangle 1.png') no-repeat,
+
+        linear-gradient(to right,
+            transparent 60%,
+            #7988BE 60%,
+            #7988BE 100%
+        );
+
+    background-size:
+        100% 100%,
+        50% 100%,
+        100% 100%;
+
+    background-position:
+        left,
+        20% 0,
+        left;
+
+    @media (max-width: 720px) {
+        background-size:
+            100% 100%,
+            80% 100%,
+            100% 100%;
+    }
+}
+
+.nav_container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 8vh;
+    font-family: "Bebas Neue";
+}
+
+nav h3 {
+    font-size: 30px;
+    background-color: black;
+    color: white;
+    padding: 18px 22px 13px 27px;
+}
+
+nav a {
+    margin-right: 30px;
+    font-size: 24px;
+    text-decoration: none;
+    color: white;
+}
+
+main {
+    height: 92vh;
+    align-content: center;
+}
+
+.mn-cont {
+    display: flex;
+    gap: 100px;
+
+    @media (max-width: 720px) {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 20px;
+    }
+}
+
+main h1 {
+    font-family: 'Bebas Neue';
+    margin-top: 0;
+    font-size: 4rem;
+    margin-bottom: 15px;
+    margin-left: 174px;
+    line-height: 1;
+
+    @media (max-width: 720px) {
+        margin: auto;
+        text-align: center;
+    }
+}
+
+main p {
+    font-family: Montserrat;
+    font-size: 20px;
+    margin-left: 174px;
+
+    @media (max-width: 720px) {
+        justify-content: center;
+        text-align: center;
+        margin-left: 0;
+    }
+}
+
+.shadow {
+    position: absolute;
+    right: 35px;
+    top: 70px;
+}
+
+.section-1 {
+    height: 100vh;
+    font-family: "Bebas Neue";
+    background-image: url('images/Rectangle 4.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.section-1 div {
+    width: 55%;
+    justify-self: center;
+    padding-top: 160px;
+
+    @media (max-width: 720px) {
+        padding-top: 10px;
+    }
+}
+
+.section-1 h3 {
+    margin: 0;
+    font-size: 54px;
+    color: white;
+}
+
+.section-1 h4 {
+    color: white;
+}
+
+.section-2 {
+    margin-bottom: 40px;
+    /* position: relative; */
+
+    @media (max-width: 720px) {
+        margin: 0 60px;
+    }
+}
+
+.ft-cont {
+    display: flex;
+    gap: 90px;
+    margin-left: 174px;
+    width: 50%;
+
+    @media (max-width: 720px) {
+        flex-direction: column;
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+.section-2 h2 {
+    font-family: "Bebas Neue";
+    font-size: 4rem;
+    line-height: 1;
+    margin-bottom: 0;
+
+    @media (max-width: 720px) {
+        font-size: 2rem;
+        justify-content: start;
+        margin-left: 0;
+    }
+}
+
+.section-2 p {
+    font-family: Montserrat;
+    font-size: 20px;
+
+    @media (max-width: 720px) {
+        justify-content: center;
+        margin-left: 0;
+    }
+}
+
+.img-container {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: -80px;
+
+    @media (max-width: 720px) {
+        width: 50%;
+        height: auto;
+    }
+}
+
+.footer {
+    background-color: #9BC287;
+}
+
+footer h2 {
+    font-family: "Bebas Neue";
+    width: 20%;
+    font-size: 2rem;
+    font-weight: 800;
+    padding: 10px 17px 10px 174px;
+    margin-bottom: 40px;
+    background-color: rgba(0, 0, 0, 0.08);
+
+    @media (max-width: 720px) {
+        padding: 20px;
+        width: 70%;
+    }
+}
+
+.footer-container {
+    display: flex;
+    gap: 56px;
+    justify-content: space-between;
+    padding: 0 130px 20px 150px;
+
+    @media (max-width: 720px) {
+        flex-direction: column;
+        padding: 30px;
+        justify-content: flex-start;
+    }
+}
+
+.left-section label {
+    font-family: "Bebas Neue";
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.left-section input {
+    width: 100%;
+    padding: 15px;
+    padding-right: 100px;
+    margin-bottom: 40px;
+    border: none;
+    font-size: 16px;
+}
+
+.left-section button {
+    font-family: "Bebas Neue";
+    width: 100%;
+    padding-inline: 150px;
+    padding-block: 20px;
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.left-section button:hover {
+    opacity: 0.8;
+}
+
+.right-section {
+    width: 30%;
+
+    @media (max-width: 720px) {
+        width: 100%;
+    }
+}
+
+.right-section label {
+    font-family: "Bebas Neue";
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.right-section input {
+    width: 100%;
+    padding: 6px 0;
+    margin-bottom: 18px;
+    border: none;
+    border-bottom: 1px solid rgba(0,0,0,0.6);
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+}

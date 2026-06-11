@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <title>Drones</title>
+</head>
+<body>
+    <nav class="nav-bg">
+        <div class="nav_container">
+            <div>
+                <h3><span style="color: darkblue;">DRONE</span>.SERIES</h3>
+            </div>
+            <div>
+                <a href="#home">HOME</a>
+                <a href="#races">RACES</a>
+                <a href="#register">REGISTER</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="mn-cont">
+            <div>
+                <h1>DRONE <br>RACING GONE <br>WILD</h1>
+                <p>Register now for the ultimate <br>drone racing event. 5 mile <br>courses and over $10 million in <br>prize money!</p>
+            </div>
+
+            <div style="position: relative;">
+                <img src="images/drone-shadow.png" alt="Shadow Of a Drone" width="400px" height="300px" class="shadow">
+                <img src="images/drone.png" alt="A Drone" width="400px" height="300px">
+            </div>
+        </div>
+    </main>
+
+    <section class="section-1">
+        <div>
+            <h3>“the stadium is simply unreal. scrimba hall will make this the best drone racing event ever, period.”</h3>
+            <h4>anonymous guy</h4>
+        </div>
+    </section>
+
+    <section class="section-2">
+        <div class="ft-cont">
+            <div>
+                <h2>last year’s footage</h2>
+                <p>With over 5,000 participants, 2020 featured some of the most amazing drone races from the most competitive field ever seen.</p>
+                <p>In 2021, we’re about to double the excitement with 10,000 race participants and 100,000 fans!</p>
+            </div>
+
+
+            <div class="img-container">
+                <div style="display: flex;">
+                    <img src="images/Rectangle 8.png" alt="Drone Controller">
+                    <img src="images/Rectangle 12.png" alt="Flying Drone">
+                </div>
+                <div style="display: flex;">
+                    <img src="images/Rectangle 9.png" alt="Drone In the Sky">
+                    <img src="images/Rectangle 13.png" alt="Road from a Drone's Angle in the Sky">
+                </div>
+                <img src="images/Rectangle 10.png" alt="Drone Parts">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <h2>REGISTER FOR THE EVENT!</h2>
+        <form class="footer-container" id="register-form" method="post" action="/register" novalidate>
+            <div class="left-section">
+                <div class="form-group">
+                    <label for="name">NAME</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">EMAIL</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <button type="submit">REGISTER NOW!</button>
+            </div>
+
+            <div class="right-section">
+                <input type="tel" id="phone" name="phone" placeholder="1-555-555-3298">
+                <input type="email" id="contact-email" name="contact_email" placeholder="some@email.com">
+            </div>
+        </form>
+    </footer>
+</body>
+</html>
